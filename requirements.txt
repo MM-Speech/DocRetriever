@@ -1,0 +1,12 @@
+torch>=2.0.0,<3.0.0
+transformers>=4.40.0,<5.0.0
+nltk>=3.8,<4.0
+numpy>=1.24,<3.0
+pyyaml>=6.0,<7.0
+tqdm>=4.65
+Pillow>=10.0,<12.0
+pytest>=7.0
+
+# Optional: required only for the build_benchmark.py __main__ example.
+# Replace with your own API client if using a different VLM provider.
+# anthropic>=0.30.0
